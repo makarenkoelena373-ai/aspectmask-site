@@ -259,7 +259,7 @@ body.lock{overflow:hidden}
 <section class="fin" id="fin">
 <h2 class="o-title">Found <em class="o-real">yours</em>?</h2>
 <p class="o-sub">Open the mask and tap the button, or message me right here. I answer personally.</p>
-<a class="s-btn pri go-ig" href="https://ig.me/m/aspect_mask" target="_blank" rel="noopener" data-msg="Hi! I would like to order a mask.">Ask me or order in dm</a>
+<a class="s-btn pri go-ig" href="https://ig.me/m/aspect_mask" target="_blank" rel="noopener" data-msg="Hi, I&#39;ve been on your website. I&#39;m interested in ordering a mask.">Ask me or order in dm</a>
 <p class="s-cap">Ready to ship or made to order — that's all you need to do.</p>
 </section>
 
@@ -311,14 +311,14 @@ body.lock{overflow:hidden}
 <section class="fin end" id="end">
 <h2 class="o-title">Okay, <em class="o-real">Lena</em>,<br>I'd like to:</h2>
 <div class="dm"><div class="dm-b"><div class="dm-t">Today 14:32</div><div class="dm-m">Hi Lena, really love your work. Tell me more about this mask:</div><div class="dm-p"><img src="/assets/choose/electric-fire.jpg" alt=""></div><div class="dm-m">Is it good for a party and dancing?</div></div><div class="dm-in">Message…</div></div>
-<a class="s-btn pri go-ig" href="https://ig.me/m/aspect_mask" target="_blank" rel="noopener" data-msg="Hi! I would like to order a mask.">Ask me or order in dm</a>
+<a class="s-btn pri go-ig" href="https://ig.me/m/aspect_mask" target="_blank" rel="noopener" data-msg="Hi, I&#39;ve been on your website. I&#39;m interested in your mask.">Ask me or order in dm</a>
 </section>
 
 <footer class="ft"><img class="ft-logo" src="/assets/brand/logo-mask-white.png" alt="ASPECT MASK"><a class="ft-ig" href="https://www.instagram.com/aspect_mask/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg><span>@aspect_mask</span></a><p class="ft-c">© 2026 ASPECT MASK. All rights reserved.</p></footer>
 
 </div>
 </main>
-<div class="stk" id="stk"><a class="s-btn pri go-ig" id="stk-b" href="https://ig.me/m/aspect_mask" target="_blank" rel="noopener" data-msg="Hi! I would like to order a mask.">Ask me or order in dm</a></div>
+<div class="stk" id="stk"><a class="s-btn pri go-ig" id="stk-b" href="https://ig.me/m/aspect_mask" target="_blank" rel="noopener" data-msg="Hi, I&#39;ve been on your website. I&#39;m interested in ordering a mask.">Ask me or order in dm</a></div>
 
 <div class="s-back" id="back" aria-hidden="true"><div class="s-sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
 
@@ -398,10 +398,10 @@ var HP=['/assets/hp/nexus-1.jpg','/assets/hp/nexus-2.jpg','/assets/hp/nexus-3.jp
 var HPL1=['/assets/hp/red-on-black.jpg','/assets/hp/red-on-client.jpg'],HPL2=['/assets/hp/white-on-client.jpg','/assets/hp/rabbit.jpg'];
 function himg(u){return '<img loading="lazy" src="'+u+'" alt="High Performance headpiece by ASPECT" />'}
 document.getElementById('hpgal').innerHTML=HPL1.map(himg).join('')+HP.map(himg).join('')+HPL2.map(himg).join('');
-document.getElementById('b-hp').setAttribute('data-msg','Hi! I would like to discuss a High Performance custom project.');
+document.getElementById('b-hp').setAttribute('data-msg',"Hi, I've been on your website. I have an idea for a custom mask.");
 document.addEventListener('click',function(e){
  var b=e.target.closest('.go-ig,#b-hp');if(!b)return;
- try{navigator.clipboard.writeText(b.getAttribute('data-msg')).catch(function(){})}catch(x){}
+ var dm=b.getAttribute('data-msg');if(b.tagName==='A')b.href=IG+'?text='+encodeURIComponent(dm); try{navigator.clipboard.writeText(dm).catch(function(){})}catch(x){}
  var tn=document.getElementById('toast');tn.textContent='Message copied — paste it in the chat';tn.classList.add('show');setTimeout(function(){tn.classList.remove('show')},3500);
  var loc=b.closest('.stk')?'sticky':b.id==='b-hp'?'hp_button':b.closest('#end')?'end':b.closest('#fin')?'found_yours':'other';
  track('order_instagram_click',{item_name:b.getAttribute('data-msg'),status:'section',location:loc,page:'order'});
@@ -409,7 +409,7 @@ document.addEventListener('click',function(e){
 /* sticky CTA follows the zone: shop → HP → custom; hidden elsewhere */
 (function(){
  var stk=document.getElementById('stk'),sb=document.getElementById('stk-b');
- var Z=[['choose','Ask me or order in dm','Hi! I would like to order a mask.'],['wb','Ask me or order in dm','Hi! I would like to order a mask.'],['hp','Tell me your mask idea in dm','Hi! I would like to discuss a High Performance custom project.']];
+ var Z=[['choose','Ask me or order in dm',"Hi, I've been on your website. I'm interested in ordering a mask."],['wb','Ask me or order in dm',"Hi, I've been on your website. I'm interested in ordering a mask."],['hp','Tell me your mask idea in dm',"Hi, I've been on your website. I have an idea for a custom mask."]];
  var vis={};
  function upd(){var z=null;for(var i=0;i<Z.length;i++)if(vis[Z[i][0]])z=Z[i];if(z&&z[0]==='wb'&&vis.nxt)z=null;
   if(z){sb.textContent=z[1];sb.setAttribute('data-msg',z[2])}stk.classList.toggle('on',!!z&&!vis.fin&&!vis.end&&!vis.hpact&&!document.body.classList.contains('lock'))}
