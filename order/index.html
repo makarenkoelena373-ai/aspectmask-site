@@ -459,7 +459,7 @@ function closeM(){back.classList.remove('open');back.setAttribute('aria-hidden',
 function link(m){return 'https://aspectmask.com/products/'+m.id+'/'}
 function text(m){
  if(m.status==='custom')return 'Hi! I would like to start a custom order.';
- return 'Hi! I would like the '+m.name+' Mask ('+(m.status==='stock'?'ready to ship':'made to order'+(colour?', colour: '+colour:''))+') — '+link(m);
+ return 'Hi, I\'m interested in this mask: '+link(m)+(colour&&m.status==='made'?' (colour: '+colour+')':'');
 }
 document.addEventListener('click',function(e){
  var swb=e.target.closest('.sw');if(swb){colour=swb.getAttribute('data-colour');track('colour_select',{item_name:cur?cur.name:'',colour:colour,page:'order'});sheet.querySelectorAll('.sw').forEach(function(b){b.classList.toggle('on',b===swb)});var l=sheet.querySelector('.s-swl');if(l)l.textContent='Colour: '+colour;return}
@@ -467,7 +467,7 @@ document.addEventListener('click',function(e){
  var c=e.target.closest('.m-card');if(c){e.preventDefault();openM(c.getAttribute('data-id'));history.replaceState(null,'','#'+c.getAttribute('data-id'));return}
  if(e.target.closest('[data-close]')||e.target===back){closeM();return}
  if(e.target.closest('#b-ig')&&cur){
-  var t2=text(cur);try{navigator.clipboard.writeText(t2).catch(function(){})}catch(x){}
+  var t2=text(cur);var ig=document.getElementById('b-ig');if(ig)ig.href=IG+'?text='+encodeURIComponent(t2);try{navigator.clipboard.writeText(t2).catch(function(){})}catch(x){}
   var tn=document.getElementById('toast');tn.textContent='Link to this mask copied — paste it in the chat';tn.classList.add('show');setTimeout(function(){tn.classList.remove('show')},3500);
   track('order_instagram_click',{item_name:cur.name,item_id:cur.id,status:cur.status,price:cur.price,colour:colour||'',location:'mask_sheet',page:'order'});
  }
