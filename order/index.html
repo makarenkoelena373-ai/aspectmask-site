@@ -45,6 +45,7 @@
 .m-img{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--bg-card);aspect-ratio:4/5}
 .m-img img{width:100%;height:100%;object-fit:cover;display:block}
 .m-tag{position:absolute;left:8px;top:8px;padding:6px 9px;border-radius:30px;font-size:11px;font-weight:500;line-height:1;letter-spacing:.02em}
+.m-card .m-tg{margin-top:8px;text-align:left}.m-card .m-tg .m-tag{position:static;display:inline-block}
 .m-tag.stock{background:#b7243d;color:#fff}
 .m-tag.made{background:rgba(3,2,8,.78);color:var(--fg);border:1px solid rgba(233,238,242,.35)}
 .m-tag.custom{background:rgba(3,2,8,.78);color:#e8475f;border:1px solid #e8475f}
@@ -380,7 +381,7 @@ var grid=document.getElementById('grid');
 MASKS.forEach(function(m){
  var d=document.createElement('div');
  if(m.empty){d.innerHTML='<div class="m-card m-empty"><div class="m-img"><span>Photo needed</span></div><div class="m-name">'+m.name+'</div><div class="m-price">coming soon</div></div>';grid.appendChild(d.firstChild);return}
- d.innerHTML='<a class="m-card" href="/products/'+m.id+'/" data-id="'+m.id+'"><div class="m-img"><img loading="lazy" src="'+m.photos[0]+'" alt="'+m.name+'"'+(m.pos?' style="object-position:'+m.pos+'"':'')+' />'+tag(m.status)+'</div><div class="m-name">'+m.name+'</div><div class="m-price">'+priceTxt(m)+'</div></a>';
+ d.innerHTML='<a class="m-card" href="/products/'+m.id+'/" data-id="'+m.id+'"><div class="m-img"><img loading="lazy" src="'+m.photos[0]+'" alt="'+m.name+'"'+(m.pos?' style="object-position:'+m.pos+'"':'')+' /></div><div class="m-name">'+m.name+'</div><div class="m-price">'+priceTxt(m)+'</div><div class="m-tg">'+tag(m.status)+'</div></a>';
  grid.appendChild(d.firstChild);
 });
 
