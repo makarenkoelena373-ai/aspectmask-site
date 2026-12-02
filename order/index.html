@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>How to order — ASPECT handmade masks &amp; headpieces</title>
+<meta name="description" content="Choose your ASPECT mask. Ready to ship worldwide in 5 days, or made to order in 4 days. Handmade designer masks." />
+<meta name="robots" content="noindex" />
+<link rel="canonical" href="https://aspectmask.com/order/" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Elms+Sans:wght@100..900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/style.css" />
+<style>
+.o-page{padding-bottom:60px}
+.o-top{position:absolute;z-index:5;left:0;right:0;text-align:center;padding:18px 20px 0;pointer-events:none}
+.o-top a{pointer-events:auto}
+.o-top img{width:84px;margin:0 auto;filter:invert(1);opacity:.94}
+.o-hero-media{position:relative;width:100%;max-width:900px;margin:0 auto;aspect-ratio:3/4;max-height:78svh;overflow:hidden;background:var(--bg-card)}
+.o-hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.o-hero-scrim{position:absolute;z-index:1;left:0;right:0;bottom:-1px;height:62%;background:linear-gradient(to bottom,rgba(3,2,8,0) 0%,rgba(3,2,8,.12) 28%,rgba(3,2,8,.72) 68%,#030208 100%);pointer-events:none}
+.o-hero-text{position:absolute;z-index:2;left:20px;right:20px;bottom:22px;text-align:center}
+.o-hero-text h1{font-size:32px;font-weight:400;line-height:1.1;text-wrap:balance}
+.o-real{font-style:normal;font-weight:900;color:#e8475f}
+.o-slogan{margin-top:12px;color:var(--muted);font-size:clamp(14px,4.4vw,17px);line-height:1.45;white-space:nowrap}
+.o-sec{padding:56px 0 0}
+.o-title{font-family:var(--font-display);font-size:28px;font-weight:400;line-height:1.1;text-align:center;margin-bottom:12px}
+.hlogo{display:inline-block;height:2.1em;width:auto;vertical-align:-.86em;margin-left:.45em}
+.o-sub{margin-top:8px;text-align:center;color:var(--muted);font-size:14px}
+/* how to order 1-2-3 */
+.o-how{display:flex;flex-direction:column;gap:14px;margin-top:22px}
+.o-how li{list-style:none;display:flex;gap:14px;align-items:flex-start}
+.o-how i{flex:0 0 28px;height:28px;border-radius:50%;background:var(--accent-text);color:var(--bg);font-style:normal;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.o-how i{background:transparent !important;color:#e8475f !important;border:1px solid rgba(232,71,95,.4)}
+.o-how li:nth-child(2) i{border:1.5px solid rgba(232,71,95,.7)}
+.o-how li:nth-child(3) i{border:2px solid #e8475f}
+.o-how li:nth-child(4) i{background:#e8475f !important;color:#fff !important;border:2px solid #e8475f;box-shadow:0 0 0 4px rgba(232,71,95,.2);font-size:14px}
+.o-how i svg{display:block}
+.o-how b{display:block;font-weight:500;font-size:16px}
+.o-how span{display:block;margin-top:3px;color:var(--muted);font-size:13.5px;line-height:1.5}
+.o-how em{font-style:normal;color:var(--fg)}
+/* gallery */
+.m-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.m-card{text-decoration:none;position:relative;display:block;width:100%;padding:0;border:0;background:none;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.m-img{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--bg-card);aspect-ratio:4/5}
+.m-img img{width:100%;height:100%;object-fit:cover;display:block}
+.m-tag{position:absolute;left:8px;top:8px;padding:6px 9px;border-radius:30px;font-size:11px;font-weight:500;line-height:1;letter-spacing:.02em}
+.m-tag.stock{background:#b7243d;color:#fff}
+.m-tag.made{background:rgba(3,2,8,.78);color:var(--fg);border:1px solid rgba(233,238,242,.35)}
+.m-tag.custom{background:rgba(3,2,8,.78);color:#e8475f;border:1px solid #e8475f}
+.m-empty{cursor:default}
+.m-empty .m-img{display:flex;align-items:center;justify-content:center;border:1px dashed #39363e;background:#0b0a0f;color:#77747d;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.m-name{margin-top:9px;font-family:var(--font-display);font-size:16px;line-height:1.2}
+.m-price{margin-top:2px;color:var(--muted);font-size:13px}
+/* sheet */
+.s-back{position:fixed;inset:0;z-index:80;background:rgba(3,2,8,.72);display:none;align-items:flex-end;justify-content:center}
+.s-back.open{display:flex}
+.s-sheet{position:relative;width:100%;max-width:440px;max-height:96svh;overflow-y:auto;background:var(--bg);border-radius:20px 20px 0 0;animation:sup .22s ease-out}
+@keyframes sup{from{transform:translateY(18px);opacity:0}to{transform:none;opacity:1}}
+.s-x{position:absolute;z-index:3;top:10px;right:10px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(3,2,8,.7);color:#fff;font-size:15px;cursor:pointer}
+.s-gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:20px 20px 0 0}
+.s-gal::-webkit-scrollbar{display:none}
+.s-gal img{flex:0 0 100%;scroll-snap-align:center;width:100%;aspect-ratio:4/5;height:auto;object-fit:cover;background:var(--bg-card)}
+.s-dots{display:flex;justify-content:center;gap:6px;margin:10px 0 0}
+.s-dots span{width:6px;height:6px;border-radius:50%;background:#4a4752}
+.s-dots span.on{background:var(--fg)}
+.s-body{padding:4px 20px 18px}
+.s-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
+.s-top .m-tag{position:static;flex:0 0 auto;font-size:10.5px;padding:5px 8px}
+.s-name{font-family:var(--font-display);font-size:22px;font-weight:400;line-height:1.15}
+.s-price{margin-top:4px;font-size:38px;font-weight:500;color:#e8475f;line-height:1.05;letter-spacing:.01em}
+.s-price small{margin-left:8px;color:var(--muted);font-weight:400;font-size:12px;letter-spacing:0}
+.s-sw{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.s-swl{color:var(--muted);font-size:13px;flex:1 1 100%}
+.s-swr{display:flex;gap:10px}
+.sw{width:34px;height:34px;border-radius:50%;border:1px solid rgba(233,238,242,.3);cursor:pointer;padding:0}
+.sw.on{outline:2px solid #e8475f;outline-offset:3px}
+.s-tl{display:grid;gap:10px;margin:22px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+.s-tl li{list-style:none;color:var(--muted);font-size:12px;line-height:1.4}
+.s-tl .pp{display:flex;margin-top:3px;align-items:center;gap:4px;color:var(--fg);font-weight:700;white-space:nowrap}
+.s-tl .pp img{height:12px;width:auto}
+.ppl{height:15px !important;width:auto;background:#fff;border-radius:5px;padding:3px 7px;box-sizing:content-box;vertical-align:middle}
+.s-tl i{display:block;font-style:normal;color:#77747d;font-size:11px;margin-bottom:3px}
+.o-toast{position:fixed;z-index:120;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);max-width:calc(100% - 32px);padding:12px 16px;border-radius:9px;background:#f1f1f1;color:#111;font-size:13.5px;opacity:0;pointer-events:none;transition:.25s}
+.o-toast.show{opacity:1;transform:translateX(-50%)}
+.s-cap{text-align:center;color:var(--muted);font-size:12.5px;line-height:1.45;padding:0 8px}
+.s-meta{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.s-meta .m-tag{position:static}
+.s-col{margin-top:12px;color:var(--muted);font-size:13px}
+.s-steps{margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-card);display:flex;flex-direction:column;gap:12px}
+.s-steps li{list-style:none;display:flex;gap:12px;font-size:14px;line-height:1.45}
+.s-steps i{flex:0 0 24px;height:24px;border-radius:50%;background:var(--accent-text);color:var(--bg);font-style:normal;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+.s-steps b{font-weight:500;color:var(--fg)}
+.s-note{margin-top:10px;color:var(--muted);font-size:12.5px}
+.s-act{position:sticky;bottom:0;z-index:2;display:flex;flex-direction:column;gap:7px;padding:14px 20px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(to bottom,rgba(3,2,8,0),var(--bg) 22%)}
+.s-act .s-btn{padding:18px 12px;font-size:15px}
+.s-row{display:flex;gap:10px;align-items:center}
+.s-row i{flex:0 0 24px;height:24px;border-radius:50%;background:var(--accent-text);color:var(--bg);font-style:normal;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+.s-btn{flex:1;display:block;padding:15px 12px;border-radius:9px;border:1px solid rgba(233,238,242,.35);background:transparent;color:var(--fg);font:500 13.5px/1.1 var(--font-body);letter-spacing:.03em;text-align:center;cursor:pointer}
+.s-btn.pri{border:0;color:#fff;background:linear-gradient(108deg,#711526,#a51f36 40%,#b7243d 70%,#771627)}
+.s-hint{margin-left:34px;color:var(--accent-text);font-size:12px;font-weight:700;opacity:0;transition:opacity .2s}
+.s-hint.show{opacity:1}
+.s-galw{position:relative}
+.s-badge{position:absolute;left:12px;top:12px;z-index:2}
+.s-badge .m-tag{position:static;font-size:11.5px;padding:7px 11px}
+.s-galw .s-dots{position:absolute;left:0;right:0;bottom:10px;margin:0}
+.s-galw .s-dots span{background:rgba(255,255,255,.45)}
+.s-galw .s-dots span.on{background:#fff}
+.s-line{display:flex;align-items:flex-start;gap:9px;margin-top:12px;color:var(--muted);font-size:13.5px;line-height:1.4}
+.s-line b{color:var(--fg);font-weight:500}
+.s-line .dot{flex:0 0 8px;height:8px;border-radius:50%;margin-top:6px;background:#77747d}
+.s-line .dot.stock{background:#3ddc84}
+.s-line .dot.made{background:#e8a33d}
+.s-sw{margin-top:20px}
+.sw{width:40px;height:40px}
+.s-how{margin-top:20px;border-top:1px solid var(--line)}
+.s-how summary{list-style:none;cursor:pointer;padding:14px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between}
+.s-how summary::-webkit-details-marker{display:none}
+.s-how summary::after{content:"+";color:var(--accent-text);font-size:18px;line-height:1}
+.s-how[open] summary::after{content:"–"}
+.s-how .s-tl{margin:0;padding:0 0 6px;border:0;display:flex;flex-direction:column;gap:10px}
+.s-how .s-tl li{display:flex;gap:10px;font-size:13px}
+.s-how .s-tl i{margin:0;flex:0 0 18px;color:#77747d}
+.s-trust{text-align:center;color:var(--muted);font-size:12.5px;display:flex;align-items:center;justify-content:center;gap:6px}
+.s-trust b{color:#fff;font-weight:700}
+.s-trust img{height:13px;width:auto}
+.s-price{font-size:42px}
+.s-name{margin-top:16px;font-size:20px}
+.s-how{margin-top:22px;border-top:1px solid var(--line);padding-top:16px}
+.s-hl{color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.s-how .s-tl{margin:0;padding:0;border:0;display:flex;flex-direction:column;gap:12px}
+.s-how .s-tl li{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;line-height:1.4;color:var(--fg)}
+.s-how .s-tl i{flex:0 0 24px;height:24px;border-radius:50%;background:rgba(232,71,95,.16);color:#e8475f;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0}
+.s-how .s-tl .pp{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;margin:0 0 0 5px;vertical-align:middle}
+.s-arr{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:rgba(3,2,8,.62);color:#fff;font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 0 3px}
+.s-arr.prev{left:10px}.s-arr.next{right:10px}
+body.lock{overflow:hidden}
+.m-end .m-img{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:#000;border:1px solid var(--line);padding:28px 20px;text-align:center}
+.m-end h3{font-family:var(--font-display);font-size:26px;font-weight:400;line-height:1.1;color:#fff}
+.m-end p{max-width:none;font-size:13px;line-height:1.5;color:var(--muted)}
+/* closing blocks, signpost, sections */
+.fin{margin-top:40px;padding:40px 20px 28px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-card);text-align:center;display:flex;flex-direction:column;gap:12px}
+.fin .o-sub{margin:0 auto;max-width:300px}
+.fin .s-btn{flex:none;padding:18px 12px;font-size:15px;margin-top:6px}
+.fin.end{margin:56px 0 40px}
+.nxt{margin-top:88px;text-align:center}
+.nxt-l{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.nxt-l::before,.nxt-l::after{content:"";flex:1;height:1px;background:var(--line)}
+.nxt-c{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.nxt-c a{padding:10px 14px;border:1px solid rgba(233,238,242,.3);border-radius:30px;color:var(--fg);font-size:13.5px;text-decoration:none}
+.sep{margin-top:72px;padding-top:56px;border-top:1px solid var(--line)}
+.ph{flex:0 0 78%;max-width:340px;scroll-snap-align:center;aspect-ratio:4/5;border:1px dashed #39363e;border-radius:var(--radius);background:#0b0a0f;color:#77747d;font-size:11px;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;justify-content:center;text-align:center}
+.ph-row{margin-top:16px}
+.o-hl{text-align:center;color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.wb-row{margin-top:22px}
+.wb-row .ph,.wb-row .rv{flex:0 0 46%;max-width:240px}
+.wb-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.wb-grid .ph{flex:none;max-width:none}
+.stk{position:fixed;z-index:60;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(to bottom,rgba(3,2,8,0),var(--bg) 35%);display:flex;justify-content:center;transform:translateY(120%);transition:transform .25s}
+.stk.on{transform:none}
+.stk .s-btn{flex:none;width:100%;max-width:440px;padding:16px 12px;font-size:15px}
+.as-row{margin-top:16px}
+.as-c{position:relative;flex:0 0 62%;max-width:280px;scroll-snap-align:center;aspect-ratio:4/5;border-radius:var(--radius);overflow:hidden;display:block;color:#fff;text-decoration:none;background:var(--bg-card)}
+.as-c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;flex:none;max-width:none;border-radius:0}
+.as-sh{position:absolute;inset:0;background:linear-gradient(to top,rgba(3,2,8,.82),rgba(3,2,8,0) 55%)}
+.as-t{position:absolute;left:14px;right:14px;bottom:46px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#e8e8ea}
+.as-c strong{position:absolute;left:14px;right:14px;bottom:24px;font-family:var(--font-display);font-weight:400;font-size:16px;line-height:1.2}
+.as-w{position:absolute;left:14px;bottom:8px;font-size:11px;color:#e8475f}
+/* high performance portfolio */
+#hp{margin-top:88px;padding-top:68px}
+#hp .o-title{font-size:30px}
+#hp .o-sub{margin:16px auto 0;max-width:300px;line-height:1.45}
+#choose{padding-bottom:0}
+.hp-gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:20px -20px 0;padding:0 20px}
+.hp-gal::-webkit-scrollbar{display:none}
+.hp-gal{margin-top:28px}
+.hp-gal img{flex:0 0 78%;max-width:340px;scroll-snap-align:center;aspect-ratio:4/5;height:auto;object-fit:cover;object-position:center;border-radius:var(--radius);background:var(--bg-card)}
+.hp-meta{display:flex;align-items:baseline;justify-content:center;gap:14px;margin-top:20px;color:var(--muted);font-size:14px}
+.hp-from{font-size:34px;font-weight:500;color:#e8475f;line-height:1}
+.hp-price{display:grid;grid-template-columns:1fr 1fr;margin-top:26px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-card)}
+.hp-price>div{padding:18px 14px;text-align:center;display:flex;flex-direction:column;gap:5px}
+.hp-price>div+div{border-left:1px solid var(--line)}
+.hp-price small{color:var(--muted);font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.hp-price b{font-size:28px;font-weight:500;line-height:1.05;color:#fff}
+.hp-price>div:first-child b{color:#e8475f}
+.hp-price span{color:var(--muted);font-size:12.5px;line-height:1.35}
+.ab{margin-top:8px;padding-top:68px;border-top:1px solid var(--line);padding-bottom:calc(60px + env(safe-area-inset-bottom));text-align:center}
+.ab-ph{aspect-ratio:4/5;max-width:340px;margin:22px auto 0;border:1px dashed #39363e;border-radius:var(--radius);background:#0b0a0f;color:#77747d;font-size:11px;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 20px}
+.ab-q{position:relative;margin:24px 0 0;border-radius:var(--radius);overflow:hidden;background:#000}
+.ab-q>img{display:block;width:100%;aspect-ratio:2/3.3;object-fit:cover}
+.ab-q figcaption{position:absolute;left:0;right:0;bottom:0;padding:150px 18px 16px;background:linear-gradient(to bottom,rgba(3,2,8,0),rgba(3,2,8,.82) 38%,rgba(3,2,8,.94))}
+.ab-q blockquote{margin:0;text-align:left;color:rgba(233,238,242,.9);font-size:12.5px;font-weight:300;letter-spacing:.04em;line-height:1.6}
+.ab-q blockquote p+p{margin-top:9px}
+.ab-q blockquote .ab-big{color:#fff;font-size:21px;font-weight:400;letter-spacing:.01em;line-height:1.25;margin-bottom:28px}
+.ab-q blockquote p:not(.ab-big){color:rgba(233,238,242,.72);font-size:12px;line-height:1.55}
+.ab-q::before{content:"";position:absolute;left:0;right:0;top:0;height:110px;background:linear-gradient(to bottom,rgba(3,2,8,.62),rgba(3,2,8,0));z-index:1}
+.ab-id{position:absolute;z-index:2;left:18px;top:16px;text-align:left}
+.ab-id span{display:block;color:#e8475f;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase}
+.ab-id b{display:block;margin-top:5px;font-weight:400;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#fff}
+.ab-by{display:flex;justify-content:flex-end;margin-top:12px}
+.ab-by img{width:96px;height:auto;margin-bottom:-2px}
+.ab-ph-col{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.ab-ph-col img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.dm{width:100%;max-width:330px;margin:10px auto 6px;border:1px solid var(--line);border-radius:18px;background:#000;overflow:hidden;text-align:left}
+.dm-h{display:flex;align-items:center;gap:10px;padding:11px 14px;border-bottom:1px solid var(--line)}
+.dm-av{width:30px;height:30px;border-radius:50%;background:#111;border:1px solid #2a2830;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.dm-av img{width:22px;height:auto;display:block}
+.dm-h b{font-weight:500;font-size:13.5px;color:#fff;line-height:1.1}
+.dm-h span{display:block;margin-top:2px;font-size:11px;color:#8e8c96}
+.dm-b{padding:16px 12px 6px;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.dm-t{align-self:center;font-size:10.5px;color:#77747d;margin-bottom:6px}
+.dm-m{max-width:84%;padding:9px 13px;border-radius:19px 19px 5px 19px;background:linear-gradient(135deg,#5b3df0,#7a3cf0 55%,#8f35e8);color:#fff;font-size:13.5px;line-height:1.35}
+.dm-p{width:62%;aspect-ratio:3/4;border-radius:19px 19px 5px 19px;overflow:hidden;background:#15131b}
+.dm-p img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.dm-in{margin:8px 12px 12px;padding:10px 14px;border:1px solid #2a2830;border-radius:22px;color:#77747d;font-size:13px}
+.ft{margin-top:8px;padding:56px 0 calc(48px + env(safe-area-inset-bottom));border-top:1px solid var(--line);text-align:center;display:flex;flex-direction:column;align-items:center;gap:22px}
+.ft-logo{display:block;width:210px;height:auto}
+.ft-ig{display:inline-flex;align-items:center;gap:9px;color:var(--fg);font-size:14px;letter-spacing:.04em;text-decoration:none}
+.ft-c{color:#77747d;font-size:12px;letter-spacing:.04em}
+.hp-act{margin-top:26px;padding-bottom:calc(40px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:9px}
+.hp-act .s-btn{flex:none;padding:18px 12px;font-size:15px}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1C7MHS1K0M"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-1C7MHS1K0M');</script>
+</head>
+<body class="is-ready">
+<main class="o-page">
+
+<div class="o-top"><a href="/" aria-label="ASPECT home"><img src="/assets/brand/logo.png" alt="ASPECT" /></a></div>
+<div class="o-hero-media">
+<video autoplay muted loop playsinline preload="auto" poster="/assets/brand/hero-banner.jpg" aria-label="ASPECT mask hero video">
+<source src="/assets/products/black-bird-eye/aspect-black-bird-eye-black-fashion-mask-headpiece-hero-video.webm" type="video/webm" />
+<source src="/assets/products/black-bird-eye/aspect-black-bird-eye-black-fashion-mask-headpiece-hero-video.mp4" type="video/mp4" />
+</video>
+<div class="o-hero-scrim"></div>
+<div class="o-hero-text">
+<h1>When words can't capture the <em class="o-real">real you</em></h1>
+<p class="o-slogan">Designer masks from $215.<br>Ready to ship worldwide in 5 days.</p>
+</div>
+</div>
+
+<div class="wrap">
+
+<section class="o-sec" style="padding-top:46px">
+<h2 class="o-title">How to order</h2>
+<ol class="o-how" style="padding:0">
+<li><i>1</i><div><b>Choose</b><span>the mask that highlights you. The sticker shows your path: <em>Ready to ship</em> or <em>Made to order</em>.</span></div></li>
+<li><i>2</i><div><b>Pay</b><span><em>Ready to ship:</em> via PayPal, I ship next day.<br><em>Made to order, 4 days:</em> 50% to start,<br>the rest when it's ready.</span></div></li>
+<li><i>3</i><div><b>Receive</b><span>DHL to your door in 5 days with a tracking number. Shipping is around $30.</span></div></li>
+<li><i>4</i><div><b>Enjoy yourself</b><span>Get a new experience of self-expression at events, in your content and in connection with people.</span></div></li>
+</ol>
+</section>
+
+<section class="o-sec" id="choose">
+<h2 class="o-title">Choose the mask<br>you <em class="o-real">resonate</em> with</h2>
+<div class="m-grid" id="grid"></div>
+</section>
+
+<section class="fin" id="fin">
+<h2 class="o-title">Found <em class="o-real">yours</em>?</h2>
+<p class="o-sub">Open the mask and tap the button, or message me right here. I answer personally.</p>
+<a class="s-btn pri go-ig" href="https://ig.me/m/aspect_mask" target="_blank" rel="noopener" data-msg="Hi! I would like to order a mask.">Ask me or order in dm</a>
+<p class="s-cap">Ready to ship or made to order — that's all you need to do.</p>
+</section>
+
+<section class="o-sec" id="wb" style="margin-top:72px;padding-top:0">
+<h2 class="o-title">People wearing <img class="hlogo" src="/assets/brand/logo-white.png" alt="ASPECT"></h2>
+<p class="o-sub">From all around the world.</p>
+<div class="hp-gal wb-row"><img class="rv" loading="lazy" src="/assets/reviews/r004-a-quote.jpg" alt="Kostumersha, Russia wearing ASPECT"><img class="rv" loading="lazy" src="/assets/reviews/r004-b-quote.jpg" alt="Kostumersha, Russia wearing ASPECT"><img class="rv" loading="lazy" src="/assets/reviews/r001-a-quote.jpg" alt="Minnegel, Germany wearing ASPECT"><img class="rv" loading="lazy" src="/assets/reviews/r001-b-runway.jpg" alt="Minnegel, Germany wearing ASPECT"><img class="rv" loading="lazy" src="/assets/reviews/r006-a-quote.jpg" alt="Tata Shapran, Russia wearing ASPECT"><img class="rv" loading="lazy" src="/assets/reviews/r005-a-quote.jpg" alt="Mikhail Talanov, Bali wearing ASPECT"><img class="rv" loading="lazy" src="/assets/reviews/r003-a-quote.jpg" alt="Den, Burning Man wearing ASPECT"><img class="rv" loading="lazy" src="/assets/reviews/r002-a-quote.jpg" alt="Marta Coral, Madrid wearing ASPECT"><img class="rv" loading="lazy" src="/assets/reviews/r002-b-carpet.jpg" alt="Marta Coral, Madrid wearing ASPECT"></div>
+</section>
+
+<nav class="nxt" id="nxt" aria-label="Other requests">
+<div class="nxt-l"><span>Other ways to work with me</span></div>
+</nav>
+
+<section class="o-sec" id="hp">
+<h2 class="o-title" style="text-wrap:balance">High Performance <em class="o-real">Custom</em></h2>
+<p class="o-sub" style="color:var(--fg);font-size:16px"><b style="font-weight:500">Yes, I do.</b> Headpieces for fashion shows, stage, artists, shoots and campaigns — including sets of masks for shows.</p>
+<div class="hp-price"><div><small>Price</small><b>from $305</b><span>final price depends on complexity</span></div><div><small>Time</small><b>7–14 days</b><span>to make your piece</span></div></div>
+<ol class="o-how hp-steps" style="padding:0">
+<li><i>1</i><div><b>Concept</b><span>We discuss the idea, hop on a video call and look at your references.</span></div></li>
+<li><i>2</i><div><b>Design</b><span>I choose the solution and send you a sketch, materials and construction.</span></div></li>
+<li><i>3</i><div><b>Start</b><span>You pay 50% by PayPal, I begin making it.</span></div></li>
+<li><i>4</i><div><b>Preview</b><span>Along the way I send you a work-in-progress version, so we are sure we are on the right track.</span></div></li>
+<li><i>5</i><div><b>Delivery</b><span>When it's ready, you pay the other 50% plus shipping.</span></div></li>
+</ol>
+<div class="hp-gal" id="hpgal"></div>
+<div class="o-hl" style="margin-top:30px">As seen on stage</div>
+<div class="hp-gal as-row"><a class="as-c" href="https://www.instagram.com/reel/DN21obE5G4-/" target="_blank" rel="noopener"><img loading="lazy" src="/assets/as-seen/bali-kudeta-runway.webp" alt="Bali · KUDETA 2025"><span class="as-sh"></span><span class="as-t">Fashion runway</span><strong>Bali · KUDETA 2025</strong><span class="as-w">Watch ↗</span></a><a class="as-c" href="https://www.instagram.com/reel/DJtINxZPEMQ/" target="_blank" rel="noopener"><img loading="lazy" src="/assets/as-seen/million-view-music-video.webp" alt="1M+ views"><span class="as-sh"></span><span class="as-t">Music video</span><strong>1M+ views</strong><span class="as-w">Watch ↗</span></a><a class="as-c" href="https://www.instagram.com/reel/DKpziN2vFIx/" target="_blank" rel="noopener"><img loading="lazy" src="/assets/as-seen/tata-shapran-music-video.webp" alt="Tata Shapran"><span class="as-sh"></span><span class="as-t">Artist collaboration</span><strong>Tata Shapran</strong><span class="as-w">Watch ↗</span></a><a class="as-c" href="https://www.instagram.com/reel/DOC1vN9Es4z/" target="_blank" rel="noopener"><img loading="lazy" src="/assets/as-seen/motion-stage-performance.webp" alt="MOTION"><span class="as-sh"></span><span class="as-t">Dance performance</span><strong>MOTION</strong><span class="as-w">Watch ↗</span></a><a class="as-c" href="https://www.instagram.com/reel/DawcR3Qz6if/" target="_blank" rel="noopener"><img loading="lazy" src="/assets/as-seen/mikhail-talanov-stage.webp" alt="Mikhail Talanov"><span class="as-sh"></span><span class="as-t">Stage look</span><strong>Mikhail Talanov</strong><span class="as-w">Watch ↗</span></a></div>
+<div class="hp-act" id="hpact">
+<a class="s-btn pri" id="b-hp" href="https://ig.me/m/aspect_mask" target="_blank" rel="noopener">Tell me your mask idea in dm</a>
+<p class="s-cap">To start, send a photo of your idea or a reference, a few words on what you want and what it's for.</p>
+</div>
+</section>
+
+
+
+<section class="ab" id="about">
+<h2 class="o-title">About <em class="o-real">me</em></h2>
+<figure class="ab-q">
+<img src="/assets/about/portrait-red-tall.jpg" alt="Lena Aspect wearing a hand-wrapped red headpiece">
+<div class="ab-id"><span>Designer</span><b>Lena Aspect</b></div>
+<figcaption>
+<blockquote><p class="ab-big">“A mask doesn't hide<br>— it reveals the real you.”</p><p>Every piece is a reflection of an inner state.</p><p>I'm inspired by the ever-changing nature of people, and by the beauty of structured chaos, like the aesthetics of living plants.</p><p>Each piece is made in a single copy and can't be copied or repeated, just as you can't find two identical people in this world.</p></blockquote>
+<div class="ab-by"><img src="/assets/brand/signature-lena-aspect.png" alt="Lena Aspect"></div>
+</figcaption>
+</figure>
+<div class="ab-ph-col"><img loading="lazy" src="/assets/about/sketch-w.jpg" alt="Sketch of a headpiece"><img loading="lazy" src="/assets/about/yarn-white-w.jpg" alt="Hands shaping white yarn"><img loading="lazy" src="/assets/about/weaving-black-w.jpg" alt="Hand-wrapping a black headpiece"><img loading="lazy" src="/assets/about/scissors-w.jpg" alt="Finishing a headpiece on a form"></div>
+</section>
+
+<section class="fin end" id="end">
+<h2 class="o-title">Okay, <em class="o-real">Lena</em>,<br>I'd like to:</h2>
+<div class="dm"><div class="dm-b"><div class="dm-t">Today 14:32</div><div class="dm-m">Hi Lena, really love your work. Tell me more about this mask:</div><div class="dm-p"><img src="/assets/choose/electric-fire.jpg" alt=""></div><div class="dm-m">Is it good for a party and dancing?</div></div><div class="dm-in">Message…</div></div>
+<a class="s-btn pri go-ig" href="https://ig.me/m/aspect_mask" target="_blank" rel="noopener" data-msg="Hi! I would like to order a mask.">Ask me or order in dm</a>
+</section>
+
+<footer class="ft"><img class="ft-logo" src="/assets/brand/logo-mask-white.png" alt="ASPECT MASK"><a class="ft-ig" href="https://www.instagram.com/aspect_mask/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/></svg><span>@aspect_mask</span></a><p class="ft-c">© 2026 ASPECT MASK. All rights reserved.</p></footer>
+
+</div>
+</main>
+<div class="stk" id="stk"><a class="s-btn pri go-ig" id="stk-b" href="https://ig.me/m/aspect_mask" target="_blank" rel="noopener" data-msg="Hi! I would like to order a mask.">Ask me or order in dm</a></div>
+
+<div class="s-back" id="back" aria-hidden="true"><div class="s-sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+
+<div class="o-toast" id="toast" role="status"></div>
+<script>
+(function(){
+/* =====================================================================
+   EDIT HERE — tell Claude "mask X is now made to order / ready to ship"
+   status: 'stock'  = Ready to ship
+           'made'   = Made to order (4 days)
+   Any mask not listed below defaults to 'made'.
+   ===================================================================== */
+var STATUS={
+ 'black-bird-eye':'stock',
+ 'black-fire':'stock',
+ 'face-lace-blue':'stock',
+ 'face-lace-ruby':'stock',
+ 'electric-fire':'stock'
+};
+var MADE_DAYS='4 days';
+var SHIPPING='around $30';
+var CUSTOM_FROM=290;
+var IG='https://ig.me/m/aspect_mask';
+
+/* Gallery = ONLY masks from Lena's Drive folder "Choose your mask". 3 photos each (from each mask's "for choose your mask" folder).
+   TEMP: photos load from Drive thumbnails for this draft; before publishing they must be uploaded to /assets/choose/ in the repo.
+   price: real price for in-stock masks; 250 = PLACEHOLDER for the others (Lena will send real prices). */
+function D(id,name,price,colour,files){return{id:id,name:name,price:price,colors:colour?[colour]:null,photos:files.map(function(f,i){return '/assets/choose/'+id+(i?'-'+(i+1):'')+'.jpg'})}}
+/* Empty slot: shows a dashed "photo needed" window until Lena sends the photos */
+function E(id,name){return{id:id,name:name,empty:true,price:0,colors:null,photos:[]}}
+var MASKS=[
+ D('white-bird-eye','White Bird Eye',275,null,['1a3bpVRmXPauMXJ5-a60adO6aDW9kMiXj','1OjIcgmsxJc-Wu77E2rnQgtVDE1Pw9WWZ','1cZ2FdhLYlaEWT1_GBhPbM9RskeeoqcAB']),
+ D('red-bird-eye','Red Bird Eye',275,null,['1a_of5PWwoodWohnvpy71DJa_cD7BxOHm','1QTUY-J4N8BKMHSC5tiwHYoV71kqM1ytB','1k0NZS1ttL5ldA-WtCTqKlSvFKSzQ9WQ4']),
+ D('black-bird-eye','Black Bird Eye',275,'black',['1K0UzTiJjXVStjOI8faFsQvnf9WSU15FA','15AvkvfjfiXQzQRjg-HmlUQPDMyJBIGpx','1pMBoJGN5cFSSH-wvRIiwTruOmOU9TSS0']),
+ D('black-dune','Black Dune',215,null,['19X1HDheqy8Nbhi57JDqVXCwIa-eumOpi','18zDBDO9psnsTUSFvg1TgdLg52cSvoJYo','1VedscH8qvN0n54BpNWW0_nsHw93sMAAI']),
+ D('ruby-dune','Ruby Dune',215,'red',['1DnMhbb3dWZaw8lc9ZbZ78ngN9XWk-x8s','1hvXjHDaReo2znO0NFrsPIp6cB1WtwyGT','1nVMFQqg2Bes3XwtojNac2X7JngJ5Uam4']),
+ D('black-half','Black Aspect',215,null,['1_lW-ycCbb3IlyGR9cW-Q7n8_VAmiXqLz','1M8AExHi5bHa9k6iWq8ppcugwymsf85S1','1QB8fPLNZgO_Nm6EQsw22LybWVgehy-vR']),
+ D('red-aspect','Red Aspect',215,null,['1Y7NTbyin3VdjIAh9idP9UAUMbCwlMZF-','1aSgZkpD3Ic6M-J-vx-tj9aKAuGNNVKD2','1N3v5LERHeGZEU-SdmcoUHEOtlSvsW9Dq']),
+ D('black-ballerina','Black Ballerina',215,null,['1uV0Z8RMAa8B3kEvjVuukRp4dKrzwWf3H','1GkEpCvhKNn2lw35-ouKGZ_NFX1pVyNjP','1jDS9G7nbIU90mAwvSjTctg5Z3R4mXyTR']),
+ D('face-lace-blue','Face Lace Blue',245,'blue',['1ReSm1kN7ch5zuNLnzOVqabkPRfhxGZwY','1pktrb1eiyUCi6R-BTfDjhDoTnRf3boPS','1YoC48HopUmZ2xL4Yg1F4Fcc-GbOZTysk']),
+ D('face-lace-black','Face Lace Black',245,null,['1Ds0rw5XZedpnWppj6qI66UwS-nHMm0fs','1KejyfI8_iyM7k7lAuQ6HfZNNn82PbTTg','1HlWa241xiV1Q1O5Wrd8_RGME8IKkqORb']),
+ D('face-lace-ruby','Face Lace Ruby',245,'ruby',['1mV1IW3mwJDjxTjRE1rg7RhMwLglBUoBW','1lr2uCeOlCNeUb9ZbiL7w2P3H3jno4gh_','1f0RF2eViilSe-mX2YJLLJoqzacChL6-c']),
+ D('black-fire','Black Fire',325,'black',['1rjoHpPyd7NgwaGf3g8Pfd8G6a7bmSsnN','1MeVx-0Lhb4djWLoOAbGOhMZJlW_vcX-0','1ZhzVeJGj5rgy25te9krIK2ZFVCOPi-bA']),
+ D('electric-fire','Red Fire',290,'red',['1a25vV6RQ1NQdIjdDKeKk_ievyxjiNDhj','1J67cgFDvwwRkTAVfhjVt1o7NC0DWJcf7','1ysYcnx6qqvNrUGH8DBRgG_zwbkWyTygu']),
+ D('cat-mask','Cat Mask',290,null,['1Qt-vsTI0RzNT3S7mSLkfbmBCW3o2fNC_','1HZfFqqNotLEKqdmprKAK_f_sRkA0wjaS','1t6V9JTQJH65XaIyC0_0NM0aquuvj1f3p']),
+ D('fox-mask','Fox Mask',215,null,['13L_UvBzQIQ3aaPjfewYcP3qvih5hPpFo','1umWZzlAXkTP5vDFbx4uNjIoltD4MPpe5','18JJlPA5OrAFyhpWt_DPBs-qsP3iek4Ag']),
+];
+MASKS.forEach(function(m){m.status=STATUS[m.id]||'made'});
+/* Crop focus per mask (object-position). Default is centre. 'center 0%' = keep the top of the photo. */
+var POS={'black-fire':'center 0%','electric-fire':'center 30%'};
+MASKS.forEach(function(m){if(POS[m.id])m.pos=POS[m.id]});
+/* GALLERY ORDER = the order of the list above (same models side by side, colours together). To reorder, move lines. */
+var CUSTOM={id:'custom',name:'Your own mask',status:'custom',price:CUSTOM_FROM,photos:['/assets/custom-order/aspect-custom-order-hand-crafting-mask.webp']};
+
+function tag(s){return s==='stock'?'<span class="m-tag stock">Ready to ship</span>':s==='made'?'<span class="m-tag made">Made to order · '+MADE_DAYS+'</span>':'<span class="m-tag custom">Custom</span>'}
+function priceTxt(m){return m.price?(m.status==='custom'?'from ':'')+'$'+m.price+' + shipping':'Price in Direct'}
+
+var grid=document.getElementById('grid');
+MASKS.forEach(function(m){
+ var d=document.createElement('div');
+ if(m.empty){d.innerHTML='<div class="m-card m-empty"><div class="m-img"><span>Photo needed</span></div><div class="m-name">'+m.name+'</div><div class="m-price">coming soon</div></div>';grid.appendChild(d.firstChild);return}
+ d.innerHTML='<a class="m-card" href="/products/'+m.id+'/" data-id="'+m.id+'"><div class="m-img"><img loading="lazy" src="'+m.photos[0]+'" alt="'+m.name+'"'+(m.pos?' style="object-position:'+m.pos+'"':'')+' />'+tag(m.status)+'</div><div class="m-name">'+m.name+'</div><div class="m-price">'+priceTxt(m)+'</div></a>';
+ grid.appendChild(d.firstChild);
+});
+
+/* Analytics: GA4 stream G-1C7MHS1K0M (same as main site). Event names match the main site: card_click, order_instagram_click */
+function track(n,p){try{if(typeof gtag==='function')gtag('event',n,p)}catch(x){}}
+if('IntersectionObserver' in window){
+ var seen={};
+ var ioI=new IntersectionObserver(function(es){es.forEach(function(en){var id=en.target.getAttribute('data-id');if(en.isIntersecting&&!seen[id]){seen[id]=1;var m=MASKS.filter(function(x){return x.id===id})[0];if(m)track('mask_impression',{item_name:m.name,item_id:m.id,status:m.status,position:MASKS.indexOf(m)+1,page:'order'})}})},{threshold:0.6});
+ document.querySelectorAll('.m-card[data-id]').forEach(function(c){ioI.observe(c)});
+ var ioS=new IntersectionObserver(function(es){es.forEach(function(en){var id=en.target.id;if(en.isIntersecting&&!seen['s_'+id]){seen['s_'+id]=1;track('section_view',{section:id,page:'order'})}})},{threshold:0.3});
+ ['choose','wb','hp','about','end'].forEach(function(i){var el=document.getElementById(i);if(el)ioS.observe(el)});
+}
+/* High Performance portfolio photos (Nexus White + Nexus Dark). Add/remove Drive IDs here. */
+var HP=['/assets/hp/nexus-1.jpg','/assets/hp/nexus-2.jpg','/assets/hp/nexus-3.jpg','/assets/hp/nexus-4.jpg','/assets/hp/nexus-5.jpg','/assets/hp/nexus-6.jpg'];
+var HPL1=['/assets/hp/red-on-black.jpg','/assets/hp/red-on-client.jpg'],HPL2=['/assets/hp/white-on-client.jpg','/assets/hp/rabbit.jpg'];
+function himg(u){return '<img loading="lazy" src="'+u+'" alt="High Performance headpiece by ASPECT" />'}
+document.getElementById('hpgal').innerHTML=HPL1.map(himg).join('')+HP.map(himg).join('')+HPL2.map(himg).join('');
+document.getElementById('b-hp').setAttribute('data-msg','Hi! I would like to discuss a High Performance custom project.');
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.go-ig,#b-hp');if(!b)return;
+ try{navigator.clipboard.writeText(b.getAttribute('data-msg')).catch(function(){})}catch(x){}
+ var tn=document.getElementById('toast');tn.textContent='Message copied — paste it in the chat';tn.classList.add('show');setTimeout(function(){tn.classList.remove('show')},3500);
+ var loc=b.closest('.stk')?'sticky':b.id==='b-hp'?'hp_button':b.closest('#end')?'end':b.closest('#fin')?'found_yours':'other';
+ track('order_instagram_click',{item_name:b.getAttribute('data-msg'),status:'section',location:loc,page:'order'});
+});
+/* sticky CTA follows the zone: shop → HP → custom; hidden elsewhere */
+(function(){
+ var stk=document.getElementById('stk'),sb=document.getElementById('stk-b');
+ var Z=[['choose','Ask me or order in dm','Hi! I would like to order a mask.'],['wb','Ask me or order in dm','Hi! I would like to order a mask.'],['hp','Tell me your mask idea in dm','Hi! I would like to discuss a High Performance custom project.']];
+ var vis={};
+ function upd(){var z=null;for(var i=0;i<Z.length;i++)if(vis[Z[i][0]])z=Z[i];if(z&&z[0]==='wb'&&vis.nxt)z=null;
+  if(z){sb.textContent=z[1];sb.setAttribute('data-msg',z[2])}stk.classList.toggle('on',!!z&&!vis.fin&&!vis.end&&!vis.hpact&&!document.body.classList.contains('lock'))}
+ if(!('IntersectionObserver' in window))return;
+ var io=new IntersectionObserver(function(es){es.forEach(function(en){vis[en.target.id]=en.isIntersecting});upd()},{rootMargin:'-30% 0px -30% 0px'});
+ ['choose','hp'].forEach(function(i){io.observe(document.getElementById(i))});
+ var io2=new IntersectionObserver(function(es){es.forEach(function(en){vis[en.target.id]=en.isIntersecting});upd()},{rootMargin:'0px 0px 0px 0px'});
+ io2.observe(document.getElementById('fin'));io2.observe(document.getElementById('end'));io2.observe(document.getElementById('hpact'));io2.observe(document.getElementById('wb'));io2.observe(document.getElementById('nxt'));
+ new MutationObserver(upd).observe(document.body,{attributes:true,attributeFilter:['class']});
+})();
+/* closing tile of the gallery: no card, no price, not clickable */
+(function(){var d=document.createElement('div');d.className='m-end';d.innerHTML='<div class="m-img"><h3>Need a different colour?</h3><p>Pick the mask you like<br>and tell me<br>the colour you want.</p></div>';grid.appendChild(d)})();
+var back=document.getElementById('back'),sheet=document.getElementById('sheet'),cur=null,colour=null;
+/* Colours offered for made-to-order masks — edit here to add/remove */
+var COLOURS=[{n:'Black',h:'#0c0c0e'},{n:'White',h:'#f2f2f0'},{n:'Red',h:'#c8102e'}];
+var PP='<span class="pp">by <img class="ppl" src="/assets/brand/paypal.svg" alt="PayPal" onerror="var n=this.nextElementSibling;n.style.display=\'inline\';this.remove()" /><span style="display:none">PayPal</span></span>';
+function steps(m){
+ if(m.status==='stock')return ['Pay today'+PP,'I ship tomorrow, send you a packing video<br>and the tracking number','DHL to your door in 5 days'];
+ if(m.status==='made')return ['Pay 50% today to start'+PP,'Ready in '+MADE_DAYS+'. Pay the rest + shipping','DHL to your door in 5 days, tracking included'];
+ return ['Send your idea and a reference','15–20 min online call, sketch','Approve it, pay 50%','Ready in 7 days. Pay the rest + shipping'];
+}
+function openM(id){
+ var m=id==='custom'?CUSTOM:MASKS.filter(function(x){return x.id===id})[0];if(!m)return;cur=m;
+ var col=m.status==='custom'?'':(m.status==='stock'?(m.colors?'Colour: '+m.colors[0]:''):'');
+ colour=null;
+ var sw=m.status==='made'?'<div class="s-sw"><div class="s-swl">You can choose colour:</div><div class="s-swr">'+COLOURS.map(function(c){return '<button type="button" class="sw" data-colour="'+c.n+'" style="background:'+c.h+'" aria-label="'+c.n+'"></button>'}).join('')+'</div></div>':'';
+ var imgs=m.photos.map(function(p){return '<img src="'+p+'" alt="'+m.name+'"'+(m.pos?' style="object-position:'+m.pos+'"':'')+' />'}).join('');
+ var dots=m.photos.length>1?'<div class="s-dots">'+m.photos.map(function(_,i){return '<span'+(i?'':' class="on"')+'></span>'}).join('')+'</div>':'';
+ var st=steps(m),sl=st.map(function(t,i){return '<li><i>'+(i+1)+'</i><span>'+t+'</span></li>'}).join('');
+ var c1=m.status==='custom'?'Start a custom order in Direct':'Order / discuss this mask in Direct';
+ var line=m.status==='stock'?'<b>In stock.</b> Ships tomorrow, at your door in 5 days':m.status==='made'?'<b>Made for you in '+MADE_DAYS+'.</b> Then DHL, 5 days to your door':'<b>Made for you in 7 days.</b> Then DHL, 5 days to your door';
+ var pay=m.status==='stock'?'Pay by <b>PayPal</b>':'Pay 50% to start, by <b>PayPal</b>';
+ sheet.innerHTML='<button class="s-x" aria-label="Close" data-close>✕</button><div class="s-galw"><div class="s-gal" id="gal">'+imgs+'</div><div class="s-badge">'+tag(m.status)+'</div>'+dots+'</div>'+
+ '<div class="s-body"><h3 class="s-name">'+m.name+'</h3>'+
+ '<div class="s-price">'+(m.status==='custom'?'from ':'')+'$'+m.price+'<small>+ shipping '+SHIPPING+'</small></div>'+
+ (col?'<div class="s-col">'+col+'</div>':'')+sw+
+ '<div class="s-how"><div class="s-hl">How to order</div><ol class="s-tl">'+sl+'</ol></div></div>'+
+ '<div class="s-act"><a class="s-btn pri" id="b-ig" href="'+IG+'" target="_blank" rel="noopener">'+c1+'</a>'+
+ '<div class="s-cap">Opens Instagram Direct with the designer</div></div>';
+ back.classList.add('open');back.setAttribute('aria-hidden','false');document.body.classList.add('lock');sheet.scrollTop=0;
+ var g=document.getElementById('gal');
+ g.addEventListener('scroll',function(){var i=Math.round(g.scrollLeft/g.clientWidth);var ds=sheet.querySelectorAll('.s-dots span');for(var k=0;k<ds.length;k++)ds[k].classList.toggle('on',k===i)},{passive:true});
+ track('card_click',{item_name:m.name,item_id:m.id,status:m.status,price:m.price,position:MASKS.indexOf(m)+1,page:'order'});
+}
+function closeM(){back.classList.remove('open');back.setAttribute('aria-hidden','true');document.body.classList.remove('lock');if(location.hash)history.replaceState(null,'',location.pathname)}
+function link(m){return 'https://aspectmask.com/products/'+m.id+'/'}
+function text(m){
+ if(m.status==='custom')return 'Hi! I would like to start a custom order.';
+ return 'Hi! I would like the '+m.name+' Mask ('+(m.status==='stock'?'ready to ship':'made to order'+(colour?', colour: '+colour:''))+') — '+link(m);
+}
+document.addEventListener('click',function(e){
+ var swb=e.target.closest('.sw');if(swb){colour=swb.getAttribute('data-colour');track('colour_select',{item_name:cur?cur.name:'',colour:colour,page:'order'});sheet.querySelectorAll('.sw').forEach(function(b){b.classList.toggle('on',b===swb)});var l=sheet.querySelector('.s-swl');if(l)l.textContent='Colour: '+colour;return}
+ var ar=e.target.closest('.s-arr');if(ar){var g2=document.getElementById('gal');g2.scrollBy({left:g2.clientWidth*parseInt(ar.getAttribute('data-dir'),10),behavior:'smooth'});return}
+ var c=e.target.closest('.m-card');if(c){e.preventDefault();openM(c.getAttribute('data-id'));history.replaceState(null,'','#'+c.getAttribute('data-id'));return}
+ if(e.target.closest('[data-close]')||e.target===back){closeM();return}
+ if(e.target.closest('#b-ig')&&cur){
+  var t2=text(cur);try{navigator.clipboard.writeText(t2).catch(function(){})}catch(x){}
+  var tn=document.getElementById('toast');tn.textContent='Link to this mask copied — paste it in the chat';tn.classList.add('show');setTimeout(function(){tn.classList.remove('show')},3500);
+  track('order_instagram_click',{item_name:cur.name,item_id:cur.id,status:cur.status,price:cur.price,colour:colour||'',location:'mask_sheet',page:'order'});
+ }
+});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeM()});
+if(location.hash.length>1)openM(location.hash.slice(1));
+})();
+</script>
+</body>
+</html>
