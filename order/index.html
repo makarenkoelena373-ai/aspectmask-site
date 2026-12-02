@@ -394,7 +394,7 @@ if('IntersectionObserver' in window){
  ['choose','wb','hp','about','end'].forEach(function(i){var el=document.getElementById(i);if(el)ioS.observe(el)});
 }
 /* High Performance portfolio photos (Nexus White + Nexus Dark). Add/remove Drive IDs here. */
-var HP=['/assets/hp/nexus-1.jpg','/assets/hp/nexus-2.jpg','/assets/hp/nexus-3.jpg','/assets/hp/nexus-4.jpg','/assets/hp/nexus-5.jpg','/assets/hp/nexus-6.jpg'];
+var HP=['/assets/hp/nexus-2.jpg','/assets/hp/nexus-3.jpg','/assets/hp/nexus-4.jpg','/assets/hp/nexus-6.jpg'];
 var HPL1=['/assets/hp/red-on-black.jpg','/assets/hp/red-on-client.jpg'],HPL2=['/assets/hp/white-on-client.jpg','/assets/hp/rabbit.jpg'];
 function himg(u){return '<img loading="lazy" src="'+u+'" alt="High Performance headpiece by ASPECT" />'}
 document.getElementById('hpgal').innerHTML=HPL1.map(himg).join('')+HP.map(himg).join('')+HPL2.map(himg).join('');
