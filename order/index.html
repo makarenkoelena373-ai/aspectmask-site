@@ -364,11 +364,12 @@ var MASKS=[
  D('black-fire','Black Fire',325,'black',['1rjoHpPyd7NgwaGf3g8Pfd8G6a7bmSsnN','1MeVx-0Lhb4djWLoOAbGOhMZJlW_vcX-0','1ZhzVeJGj5rgy25te9krIK2ZFVCOPi-bA']),
  D('electric-fire','Red Fire',290,'red',['1a25vV6RQ1NQdIjdDKeKk_ievyxjiNDhj','1J67cgFDvwwRkTAVfhjVt1o7NC0DWJcf7','1ysYcnx6qqvNrUGH8DBRgG_zwbkWyTygu']),
  D('cat-mask','Cat Mask',290,null,['1Qt-vsTI0RzNT3S7mSLkfbmBCW3o2fNC_','1HZfFqqNotLEKqdmprKAK_f_sRkA0wjaS','1t6V9JTQJH65XaIyC0_0NM0aquuvj1f3p']),
- D('fox-mask','Fox Mask',215,null,['13L_UvBzQIQ3aaPjfewYcP3qvih5hPpFo','1umWZzlAXkTP5vDFbx4uNjIoltD4MPpe5','18JJlPA5OrAFyhpWt_DPBs-qsP3iek4Ag']),
+ D('fox-mask','Fox Mask',235,null,['13L_UvBzQIQ3aaPjfewYcP3qvih5hPpFo','1umWZzlAXkTP5vDFbx4uNjIoltD4MPpe5','18JJlPA5OrAFyhpWt_DPBs-qsP3iek4Ag']),
+ D('black-horn','Black Horn',235,null,['1clThm-oBuoL03CHFv_n-u2G4PA7jS8nS']),
 ];
 MASKS.forEach(function(m){m.status=STATUS[m.id]||'made'});
 /* Crop focus per mask (object-position). Default is centre. 'center 0%' = keep the top of the photo. */
-var POS={'black-fire':'center 0%','electric-fire':'center 30%'};
+var POS={'black-fire':'center 0%','electric-fire':'center 30%','black-horn':'center 0%'};
 MASKS.forEach(function(m){if(POS[m.id])m.pos=POS[m.id]});
 /* GALLERY ORDER = the order of the list above (same models side by side, colours together). To reorder, move lines. */
 var CUSTOM={id:'custom',name:'Your own mask',status:'custom',price:CUSTOM_FROM,photos:['/assets/custom-order/aspect-custom-order-hand-crafting-mask.webp']};
