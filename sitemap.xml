@@ -112,4 +112,8 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <loc>https://aspectmask.com/products/fox-mask/</loc>
 <image:image><image:loc>https://aspectmask.com/assets/choose/fox-mask.jpg</image:loc></image:image>
 </url>
+<url>
+<loc>https://aspectmask.com/products/black-horn/</loc>
+<image:image><image:loc>https://aspectmask.com/assets/choose/black-horn.jpg</image:loc></image:image>
+</url>
 </urlset>
